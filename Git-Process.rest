@@ -1,4 +1,4 @@
-#Git process
+Git process
 
 	Create repository
 		↓
