@@ -6,8 +6,9 @@ Git process
 		↓
 	Edit and check status
 		↓
-	If New file then, git add
-	After that Commit
+        Git add
+                ↓
+	Commit
 		↓
 	Push to　server
 		↓
