@@ -1,4 +1,4 @@
-Git process
+<code>Git process<code>
 	Create repository
 		↓
 	Clone to PC
